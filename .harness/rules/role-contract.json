@@ -1,0 +1,54 @@
+{
+  "source_paths": [
+    "app/*",
+    "src/*",
+    "tests/unit/*",
+    "index.html",
+    "assets/*",
+    "releases/*",
+    "content/*",
+    "tests/test_*.py"
+  ],
+  "independent_test_paths": [
+    "tests/e2e/*",
+    "tests/acceptance/*"
+  ],
+  "sensitive_names": [
+    "package.json",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+    "pyproject.toml",
+    "requirements.txt",
+    "poetry.lock",
+    "uv.lock",
+    "pom.xml",
+    "go.mod",
+    "go.sum",
+    "Cargo.toml",
+    "Cargo.lock",
+    "schema.sql",
+    "schema.prisma"
+  ],
+  "sensitive_directories": [
+    "migrations",
+    "migration"
+  ],
+  "controller_prefixes": [
+    ".harness-runtime/",
+    ".harness/",
+    ".codex/",
+    ".github/",
+    ".cursor/",
+    ".claude/",
+    "deliverables/_archive/",
+    "qa/",
+    "qa-tools/",
+    "scripts/",
+    "adapters/loopforge/"
+  ],
+  "controller_files": [
+    "harness.json",
+    "AGENTS.md"
+  ]
+}

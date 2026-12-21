@@ -1,0 +1,161 @@
+{
+  "environment": "staging",
+  "inputs": [
+    "index.html",
+    "assets/**/*",
+    "releases/**/*",
+    "tests/test_*.py",
+    "specs/history-v1/*.md",
+    "specs/history-v1/*.json"
+  ],
+  "verification_inputs": [
+    "scripts/harness*.py",
+    ".harness/workflows/*.json",
+    ".harness/rules/*",
+    ".harness/hooks/*.sh",
+    "adapters/loopforge/*.py",
+    "qa/*.py",
+    "qa/*.json",
+    "qa/*.mjs",
+    "specs/history-v1/*.json",
+    "qa-tools/*.py"
+  ],
+  "loopforge": {
+    "real_contract": true,
+    "daily": {
+      "unit_test": [
+        "env",
+        "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1",
+        "python3",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q"
+      ],
+      "unit_test_globs": [
+        "tests/test_*.py",
+        "tests/unit/**/*.py"
+      ],
+      "source_globs": [
+        "index.html",
+        "assets/**/*",
+        "releases/**/*",
+        "src/**/*",
+        "content/**/*"
+      ],
+      "expected_failure_pattern": "(?m)^E +AssertionError: 同一发布版本须同时覆盖商朝和西周",
+      "infra_failure_pattern": "ModuleNotFoundError|ImportError|ERROR collecting|ERROR at setup|SyntaxError|ERROR at teardown",
+      "timeout_seconds": 90
+    }
+  },
+  "preflight": {
+    "validate-plan": [
+      "python3",
+      "qa-tools/contract.py"
+    ],
+    "unit-tests": [
+      "env",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1",
+      "python3",
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "-q",
+      "tests"
+    ]
+  },
+  "acceptance": {
+    "AC-001": [
+      "python3",
+      "qa/check.py",
+      "AC-001"
+    ],
+    "AC-002": [
+      "python3",
+      "qa/check.py",
+      "AC-002"
+    ],
+    "AC-003": [
+      "python3",
+      "qa/check.py",
+      "AC-003"
+    ],
+    "AC-004": [
+      "python3",
+      "qa/check.py",
+      "AC-004"
+    ],
+    "AC-005": [
+      "python3",
+      "qa/check.py",
+      "AC-005"
+    ],
+    "AC-006": [
+      "python3",
+      "qa/check.py",
+      "AC-006"
+    ],
+    "AC-007": [
+      "python3",
+      "qa/check.py",
+      "AC-007"
+    ],
+    "AC-008": [
+      "python3",
+      "qa/check.py",
+      "AC-008"
+    ],
+    "AC-009": [
+      "python3",
+      "qa/check.py",
+      "AC-009"
+    ],
+    "AC-010": [
+      "python3",
+      "qa/check.py",
+      "AC-010"
+    ],
+    "AC-011": [
+      "python3",
+      "qa/check.py",
+      "AC-011"
+    ],
+    "AC-012": [
+      "python3",
+      "qa/check.py",
+      "AC-012"
+    ],
+    "AC-013": [
+      "python3",
+      "qa/check.py",
+      "AC-013"
+    ]
+  },
+  "build": [
+    "python3",
+    "qa/site.py",
+    "build"
+  ],
+  "deploy": [
+    "python3",
+    "qa/site.py",
+    "deploy"
+  ],
+  "verify": [
+    "python3",
+    "qa/site.py",
+    "verify"
+  ],
+  "rollback": [
+    "python3",
+    "qa/site.py",
+    "rollback"
+  ],
+  "observe": [
+    "python3",
+    "qa/site.py",
+    "observe"
+  ]
+}

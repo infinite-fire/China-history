@@ -1,0 +1,248 @@
+{
+  "profiles": {
+    "quick": [
+      "proposal",
+      "requirements",
+      "design",
+      "implementation",
+      "acceptance",
+      "review",
+      "release",
+      "observe",
+      "archive"
+    ],
+    "standard": [
+      "proposal",
+      "requirements",
+      "design",
+      "readiness",
+      "implementation",
+      "acceptance",
+      "review",
+      "release",
+      "observe",
+      "archive"
+    ],
+    "refactor": [
+      "proposal",
+      "impact",
+      "requirements",
+      "design",
+      "readiness",
+      "implementation",
+      "acceptance",
+      "review",
+      "release",
+      "observe",
+      "archive"
+    ],
+    "full": [
+      "clarification",
+      "proposal",
+      "impact",
+      "requirements",
+      "design",
+      "readiness",
+      "planning",
+      "implementation",
+      "integration",
+      "acceptance",
+      "review",
+      "security-review",
+      "business-acceptance",
+      "release-preparation",
+      "release-readiness",
+      "release",
+      "observe",
+      "archive"
+    ]
+  },
+  "stages": {
+    "proposal": {
+      "role": "project-manager",
+      "files": [
+        "proposal.md"
+      ],
+      "reject_to": [
+        "clarification"
+      ]
+    },
+    "impact": {
+      "role": "solution-architect",
+      "files": [
+        "impact-analysis.md"
+      ],
+      "reject_to": [
+        "proposal"
+      ]
+    },
+    "requirements": {
+      "role": "business-analyst",
+      "files": [
+        "requirements.md",
+        "spec-delta.md",
+        "acceptance.json"
+      ],
+      "reject_to": [
+        "proposal",
+        "clarification"
+      ]
+    },
+    "design": {
+      "role": "solution-architect",
+      "files": [
+        "design.md"
+      ],
+      "reject_to": [
+        "requirements"
+      ]
+    },
+    "readiness": {
+      "role": "readiness-reviewer",
+      "files": [
+        "readiness-review.md"
+      ],
+      "reject_to": [
+        "requirements",
+        "design"
+      ]
+    },
+    "implementation": {
+      "role": "developer",
+      "files": [
+        "dev-log.md"
+      ],
+      "reject_to": [
+        "requirements",
+        "design"
+      ]
+    },
+    "acceptance": {
+      "role": "test-engineer",
+      "files": [],
+      "reject_to": [
+        "requirements",
+        "design",
+        "implementation"
+      ]
+    },
+    "review": {
+      "role": "code-reviewer",
+      "files": [
+        "code-review.md"
+      ],
+      "reject_to": [
+        "requirements",
+        "design",
+        "implementation",
+        "acceptance"
+      ]
+    },
+    "release": {
+      "role": "release-manager",
+      "files": [
+        "release-plan.md"
+      ],
+      "reject_to": [
+        "design",
+        "implementation",
+        "acceptance",
+        "review"
+      ]
+    },
+    "observe": {
+      "role": "release-manager",
+      "files": []
+    },
+    "archive": {
+      "role": "project-manager",
+      "files": []
+    },
+    "clarification": {
+      "role": "requirements-clarifier",
+      "files": [
+        "clarification.md",
+        "clarification.json"
+      ]
+    },
+    "planning": {
+      "role": "delivery-planner",
+      "files": [
+        "delivery-plan.md"
+      ],
+      "reject_to": [
+        "design",
+        "requirements"
+      ]
+    },
+    "integration": {
+      "role": "integration-engineer",
+      "files": [
+        "integration-report.md"
+      ],
+      "reject_to": [
+        "design",
+        "implementation"
+      ]
+    },
+    "security-review": {
+      "role": "security-reviewer",
+      "files": [
+        "security-review.md"
+      ],
+      "reject_to": [
+        "design",
+        "implementation",
+        "acceptance"
+      ]
+    },
+    "business-acceptance": {
+      "role": "business-acceptance-reviewer",
+      "files": [
+        "business-acceptance.md"
+      ],
+      "reject_to": [
+        "clarification",
+        "requirements",
+        "acceptance"
+      ]
+    },
+    "release-preparation": {
+      "role": "release-manager",
+      "files": [
+        "release-plan.md"
+      ],
+      "reject_to": [
+        "design",
+        "implementation",
+        "acceptance"
+      ]
+    },
+    "release-readiness": {
+      "role": "release-readiness-reviewer",
+      "files": [
+        "release-readiness.md"
+      ],
+      "reject_to": [
+        "release-preparation",
+        "security-review",
+        "business-acceptance",
+        "design"
+      ]
+    }
+  },
+  "overrides": {
+    "full": {
+      "release": {
+        "files": [],
+        "reject_to": [
+          "release-preparation",
+          "release-readiness"
+        ]
+      },
+      "observe": {
+        "role": "site-reliability-engineer"
+      }
+    }
+  }
+}

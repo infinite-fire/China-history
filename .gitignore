@@ -1,0 +1,11 @@
+.DS_Store
+.env*
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.harness-runtime/
+changes/LF-RUN/
+deliverables/_archive/
+qa-evidence/

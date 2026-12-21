@@ -1,0 +1,238 @@
+{
+  "sources": {
+    "SJ3": [
+      "司马迁《史记·殷本纪》",
+      "https://zh.wikisource.org/zh-hans/史記/卷003"
+    ],
+    "SJ4": [
+      "司马迁《史记·周本纪》",
+      "https://zh.wikisource.org/zh-hans/史記/卷004"
+    ],
+    "YX": [
+      "联合国教科文组织 · 殷墟",
+      "https://whc.unesco.org/en/list/1114/"
+    ]
+  },
+  "dynasties": [
+    {
+      "name": "商朝",
+      "periodId": "shang",
+      "stages": [
+        "早商",
+        "中商",
+        "晚商"
+      ],
+      "events": [
+        {
+          "id": "shang-01",
+          "stage": "早商",
+          "relatedPlace": "亳",
+          "person": "汤",
+          "summary": "汤以亳为居地，叙事从商族迁徙讲起",
+          "sourceId": "SJ3",
+          "locator": "成汤·居亳"
+        },
+        {
+          "id": "shang-02",
+          "stage": "早商",
+          "relatedPlace": "亳",
+          "person": "伊尹",
+          "summary": "伊尹参与汤的政事，入仕经过有不同传说",
+          "sourceId": "SJ3",
+          "locator": "成汤·伊尹"
+        },
+        {
+          "id": "shang-03",
+          "stage": "早商",
+          "relatedPlace": "桐宫",
+          "person": "太甲",
+          "summary": "太甲一度离开政治中心，由伊尹摄政",
+          "sourceId": "SJ3",
+          "locator": "太甲·桐宫"
+        },
+        {
+          "id": "shang-04",
+          "stage": "早商",
+          "relatedPlace": "桐宫",
+          "person": "伊尹",
+          "summary": "太甲结束在桐宫的生活后重新执政",
+          "sourceId": "SJ3",
+          "locator": "太甲·复政"
+        },
+        {
+          "id": "shang-05",
+          "stage": "中商",
+          "relatedPlace": "亳",
+          "person": "太戊",
+          "summary": "太戊任用伊陟，传世记述将这一时期与修政相连",
+          "sourceId": "SJ3",
+          "locator": "太戊·伊陟"
+        },
+        {
+          "id": "shang-06",
+          "stage": "中商",
+          "relatedPlace": "隞",
+          "person": "中丁",
+          "summary": "中丁迁居隞，作为迁都序列的一站",
+          "sourceId": "SJ3",
+          "locator": "中丁·迁隞"
+        },
+        {
+          "id": "shang-07",
+          "stage": "中商",
+          "relatedPlace": "相",
+          "person": "河亶甲",
+          "summary": "河亶甲时期的居地在传世记录中称相",
+          "sourceId": "SJ3",
+          "locator": "中丁·居相"
+        },
+        {
+          "id": "shang-08",
+          "stage": "中商",
+          "relatedPlace": "邢",
+          "person": "祖乙",
+          "summary": "祖乙迁居，地名按文本版本保留异说空间",
+          "sourceId": "SJ3",
+          "locator": "中丁·祖乙"
+        },
+        {
+          "id": "shang-09",
+          "stage": "晚商",
+          "relatedPlace": "傅险",
+          "person": "武丁",
+          "summary": "武丁寻访傅说，后任其参与治理",
+          "sourceId": "SJ3",
+          "locator": "武丁·访傅说"
+        },
+        {
+          "id": "shang-10",
+          "stage": "晚商",
+          "relatedPlace": "殷墟",
+          "person": "妇好",
+          "summary": "妇好墓的随葬材料为研究晚商王室活动提供实物线索",
+          "sourceId": "YX",
+          "locator": "殷墟·妇好墓"
+        },
+        {
+          "id": "shang-11",
+          "stage": "晚商",
+          "relatedPlace": "牧野",
+          "person": "帝辛",
+          "summary": "商军在牧野失利，商王朝统治走向终结",
+          "sourceId": "SJ4",
+          "locator": "武王·牧野之战"
+        }
+      ]
+    },
+    {
+      "name": "西周",
+      "periodId": "western-zhou",
+      "stages": [
+        "建国与营建",
+        "王室经营",
+        "晚期政局"
+      ],
+      "events": [
+        {
+          "id": "western-zhou-01",
+          "stage": "建国与营建",
+          "relatedPlace": "盟津",
+          "person": "武王",
+          "summary": "武王率军东行，在盟津观察诸侯的反应",
+          "sourceId": "SJ4",
+          "locator": "武王·观兵"
+        },
+        {
+          "id": "western-zhou-02",
+          "stage": "建国与营建",
+          "relatedPlace": "牧野",
+          "person": "武王",
+          "summary": "武王在牧野战前向参战各方申明出师缘由",
+          "sourceId": "SJ4",
+          "locator": "武王·牧誓"
+        },
+        {
+          "id": "western-zhou-03",
+          "stage": "建国与营建",
+          "relatedPlace": "殷",
+          "person": "管叔",
+          "summary": "周初安排管叔、蔡叔协助治理殷地",
+          "sourceId": "SJ4",
+          "locator": "武王·治殷"
+        },
+        {
+          "id": "western-zhou-04",
+          "stage": "建国与营建",
+          "relatedPlace": "殷",
+          "person": "周公旦",
+          "summary": "周公参与平定武庚等人的叛乱",
+          "sourceId": "SJ4",
+          "locator": "成王·东征"
+        },
+        {
+          "id": "western-zhou-05",
+          "stage": "建国与营建",
+          "relatedPlace": "丰",
+          "person": "成王",
+          "summary": "成王在丰安排东部营建事宜",
+          "sourceId": "SJ4",
+          "locator": "成王·在丰"
+        },
+        {
+          "id": "western-zhou-06",
+          "stage": "建国与营建",
+          "relatedPlace": "洛邑",
+          "person": "召公",
+          "summary": "召公参与洛邑选址营建，周公复核",
+          "sourceId": "SJ4",
+          "locator": "成王·洛邑"
+        },
+        {
+          "id": "western-zhou-07",
+          "stage": "王室经营",
+          "relatedPlace": "江上",
+          "person": "昭王",
+          "summary": "昭王南行未归，具体经过与地点不作唯一判断",
+          "sourceId": "SJ4",
+          "locator": "昭王·南巡"
+        },
+        {
+          "id": "western-zhou-08",
+          "stage": "王室经营",
+          "relatedPlace": "犬戎相关地域",
+          "person": "穆王",
+          "summary": "穆王出师前面对祭公谋父的劝谏，行军路线不宜画实",
+          "sourceId": "SJ4",
+          "locator": "穆王·征犬戎"
+        },
+        {
+          "id": "western-zhou-09",
+          "stage": "晚期政局",
+          "relatedPlace": "彘",
+          "person": "厉王",
+          "summary": "厉王离开王都，流居于彘",
+          "sourceId": "SJ4",
+          "locator": "厉王·国人"
+        },
+        {
+          "id": "western-zhou-10",
+          "stage": "晚期政局",
+          "relatedPlace": "彘",
+          "person": "宣王",
+          "summary": "厉王去世后，王子静继位。彘是相关地，不作即位地",
+          "sourceId": "SJ4",
+          "locator": "共和·立宣王"
+        },
+        {
+          "id": "western-zhou-11",
+          "stage": "晚期政局",
+          "relatedPlace": "骊山",
+          "person": "幽王",
+          "summary": "王室内争与外部冲突叠加，幽王遇害，西周政局终结",
+          "sourceId": "SJ4",
+          "locator": "幽王·骊山"
+        }
+      ]
+    }
+  ]
+}

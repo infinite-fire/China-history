@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "project": "china-history",
+  "releaseManifest": "releases/{releaseId}/manifest.json",
+  "requiredPeriods": ["商朝", "西周"],
+  "minimumContent": {"periodsPerDynasty":3,"placesPerDynasty":3,"peoplePerDynasty":6,"eventsPerDynasty":10},
+  "performance": {"mode":"measure-and-report","threshold":null,"unit":"ms","minimumSamples":30}
+}
