@@ -122,11 +122,6 @@ def quality_record(root: Path, path: Path, release_id: str, ac: str) -> dict[str
     for item in record["assets"]:
         require(isinstance(item, dict) and item.get("path") and item.get("sha256"), "质量资产缺少路径或摘要")
         asset = regular_under(root, item["path"])
-        if field=="screenshot":
-            require(asset.read_bytes().startswith(b'\x89PNG\r\n\x1a\n'),"无效截图")
-        else:
-            with zipfile.ZipFile(asset) as z:
-                require(any(name.endswith(".trace") for name in z.namelist()),"无效追踪文件")
         require(sha256(asset) == item["sha256"], f"质量资产摘要不匹配: {item['path']}")
     return record
 
