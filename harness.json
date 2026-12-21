@@ -6,7 +6,8 @@
     "releases/**/*",
     "tests/test_*.py",
     "specs/history-v1/*.md",
-    "specs/history-v1/*.json"
+    "specs/history-v1/*.json",
+    "tests/test_map_periods.py"
   ],
   "verification_inputs": [
     "scripts/harness*.py",
@@ -18,7 +19,8 @@
     "qa/*.json",
     "qa/*.mjs",
     "specs/history-v1/*.json",
-    "qa-tools/*.py"
+    "qa-tools/*.py",
+    "tests/test_harness_config.py"
   ],
   "loopforge": {
     "real_contract": true,
@@ -63,7 +65,8 @@
       "-p",
       "no:cacheprovider",
       "-q",
-      "tests"
+      "tests",
+      "qa-tools"
     ]
   },
   "acceptance": {
